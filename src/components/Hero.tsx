@@ -7,7 +7,7 @@ const Hero = ()=> {
         </p>
 
         <h1 className="text-5xl md:text-7xl font-bold mb-6">
-          Satoshi
+          Shaun Mondal
         </h1>
 
         <h2 className="text-2xl md:text-3xl text-zinc-300 mb-8">

@@ -8,7 +8,7 @@ export const projects: Project[] = [
     description:
       "Administrative dashboard for managing business operations.",
 
-    tech: ["Next.js", "Postgres", "TypeScript", "Prisma", "jwt"],
+    tech: ["Next.js", "PostgreSQL ", "TypeScript", "Prisma", "Tailwind.css", "jwt"],
 
     github:
       "https://github.com/Satoshi5054/Business-Administration",
@@ -23,7 +23,7 @@ export const projects: Project[] = [
     description:
       "Realtime chat application with modern messaging features.",
 
-    tech: ["React", "TypeScript", "Node.js", "Socket.io", "Prisma"],
+    tech: ["React", "TypeScript", "Node.js", "Socket.io", "Tailwind.css", "Prisma"],
 
     github:
       "https://github.com/Satoshi5054/Chat-Application",
@@ -54,5 +54,18 @@ export const projects: Project[] = [
 
     github:
       "https://github.com/Satoshi5054/PaymentApp",
+  },
+
+  {
+    id: 5,
+    title: "Portfolio",
+
+    description:
+      "Personal portfolio showing my projects",
+
+    tech: ["React", "Node.js", "Tailwind.css"],
+
+    github:
+      "https://github.com/Satoshi5054/Portfolio",
   },
 ]

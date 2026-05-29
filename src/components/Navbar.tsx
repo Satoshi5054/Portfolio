@@ -3,7 +3,7 @@ const Navbar = ()=>{
     <nav className="sticky top-0 z-50 border-b border-zinc-800 bg-zinc-950/80 backdrop-blur">
       <div className="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
         <h1 className="text-2xl font-bold">
-          Satoshi
+          Shaun Mondal
         </h1>
 
         <ul className="flex items-center gap-6 text-sm md:text-base">

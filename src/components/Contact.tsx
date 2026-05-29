@@ -6,7 +6,15 @@ const Contact = ()=> {
       </h2>
 
       <p className="text-zinc-400">
-        shaunricky1984@gmail.com
+        Eamil: shaunricky1984@gmail.com
+      </p>
+      <p className="text-zinc-400">
+        LinkedIn: <a 
+          href="www.linkedin.com/in/shaunmondal" 
+          target="_blank"
+          className="hover:text-blue-300"
+          >
+            www.linkedin.com/in/shaunmondal</a>
       </p>
     </section>
   )
