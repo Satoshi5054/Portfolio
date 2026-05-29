@@ -1,73 +1,122 @@
-# React + TypeScript + Vite
+# Satoshi's Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A personal portfolio site built with **React 19 + TypeScript + Vite**, styled with TailwindCSS and deployed on Vercel.
 
-Currently, two official plugins are available:
+> 🔗 **Live site:** [portfolio-kappa-puce-61.vercel.app](https://shaun-portfolio-5054.vercel.app/)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Component-driven UI with React 19 and TypeScript
+- Fast HMR development via Vite
+- TailwindCSS styling with custom configuration
+- Data-driven Projects and Skills sections — easy to update without touching components
+- Production-ready static build deployable to any CDN/hosting
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## Tech Stack
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+| Layer | Tool |
+|---|---|
+| Framework | React 19 |
+| Language | TypeScript |
+| Bundler | Vite |
+| Styling | TailwindCSS |
+| Linting | ESLint |
+| Hosting | Vercel |
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+---
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+## Project Structure
+
+```
+Portfolio/
+├── public/                  # Static assets
+├── src/
+│   ├── components/
+│   │   ├── Navbar.tsx
+│   │   ├── Hero.tsx
+│   │   ├── About.tsx
+│   │   ├── Projects.tsx
+│   │   ├── ProjectCard.tsx
+│   │   ├── Skills.tsx
+│   │   ├── Resume.tsx
+│   │   ├── Contact.tsx
+│   │   └── Footer.tsx
+│   ├── data/
+│   │   ├── projects.ts      # ← Edit your projects here
+│   │   └── skills.ts        # ← Edit your skills here
+│   ├── types/
+│   │   └── project.ts
+│   ├── App.tsx
+│   └── main.tsx
+├── index.html
+├── vite.config.ts
+└── tailwind.config.*
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+---
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+## Getting Started
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+**Prerequisites:** Node.js 18+ and npm
+
+```bash
+# Clone the repo
+git clone https://github.com/Satoshi5054/Portfolio.git
+cd Portfolio
+
+# Install dependencies
+npm install
+
+# Start dev server (http://localhost:5173)
+npm run dev
 ```
+
+### Available Scripts
+
+| Script | Description |
+|---|---|
+| `npm run dev` | Start Vite dev server with HMR |
+| `npm run build` | Type-check and build for production |
+| `npm run preview` | Preview the production build locally |
+| `npm run lint` | Run ESLint |
+
+---
+
+## Customizing Content
+
+**Projects** — edit `src/data/projects.ts`:
+```ts
+export const projects: Project[] = [
+  {
+    title: "My Project",
+    description: "What it does",
+    tech: ["React", "Node.js"],
+    github: "https://github.com/...",
+    live: "https://...",
+  },
+];
+```
+
+**Skills** — edit `src/data/skills.ts` to add, remove, or reorder skills.
+
+**Types** — if you add fields to a project (e.g. `thumbnail`), update `src/types/project.ts` first, then adjust usages in `src/data/projects.ts` and `src/components/ProjectCard.tsx`.
+
+---
+
+## Deployment
+
+Build the static site:
+```bash
+npm run build
+# Output is in dist/
+```
+
+**Vercel (recommended):** Connect the repo — Vercel auto-detects Vite. Build command: `npm run build`, output dir: `dist`.
+
+**Netlify:** Set build command to `npm run build`, publish directory to `dist`.
+
+**GitHub Pages:** Use the [`vite-plugin-gh-pages`](https://github.com/nichitaa/vite-plugin-gh-pages) plugin or deploy `dist/` with a GitHub Actions workflow.

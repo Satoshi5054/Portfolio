@@ -31,10 +31,21 @@ const ProjectCard = ({ project }: ProjectCardProps)=> {
           href={project.github}
           target="_blank"
           rel="noopener noreferrer"
-          className="bg-sky-500 text-white px-4 py-2 rounded-lg font-medium transition-colors hover:bg-sky-400"
+          className="bg-sky-500 text-white px-4 py-2 rounded-lg font-medium transition-colors hover:bg-blue-500"
         >
           GitHub
         </a>
+
+        {project.linkedin && (
+          <a
+            href={project.linkedin}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="bg-sky-500 text-white px-4 py-2 rounded-lg font-medium transition-colors hover:bg-blue-500"
+          >
+            LinkedIn
+          </a>
+        )}
 
         {project.live && (
           <a
