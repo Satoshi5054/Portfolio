@@ -7,7 +7,7 @@ const Resume = () => {
 
             <div className="flex flex-wrap gap-4 justify-start">
                 <a
-                    href="/Resume.pdf"
+                    href="/Resume_3.pdf"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="bg-sky-500 text-white px-6 py-3 rounded-lg transition-transform duration-200 hover:-translate-y-0.5 hover:bg-sky-400 font-medium shadow-md shadow-sky-200"
@@ -16,7 +16,7 @@ const Resume = () => {
                 </a>
 
                 <a
-                    href="/resume.pdf"
+                    href="/Resume_3.pdf"
                     download
                     className="border border-sky-200 px-6 py-3 rounded-lg text-sky-700 transition-colors duration-200 hover:bg-sky-50"
                 >
